@@ -24,3 +24,19 @@ function getLastEmployeeLastName(employees){
     
 }
 getLastEmployeeLastName(employees);
+/*----------------------------------------------------------------------------*/
+// Obtenez le service de l'employé dont l'identifiant est le 5
+
+// Nom de la fonction :getEmployeeDepartmentById
+// Saisir :employees, 5
+// Sortir :"Marketing"
+// Résultat attendu : Renvoie le département de l'employé dont l'ID est 5.
+
+function getEmployeeDepartmentById(employees,idD){
+        
+       console.log(employees[idD].department);
+}
+     getEmployeeDepartmentById(employees,4);
+
+/*----------------------------------------------------------------------------*/
+
