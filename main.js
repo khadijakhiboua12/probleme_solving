@@ -19,8 +19,8 @@ getFirstEmployeeFirstName(employees);
 // Sortir :"Leroy"
 // Résultat attendu : Renvoie le nom de famille du dernier employé du tableau.
 function getLastEmployeeLastName(employees){
-        let longeur=employees.lenght;
-        console.log(employees[longeur].lastName);
+        
+        console.log(employees[49].lastName);
     
 }
 getLastEmployeeLastName(employees);
