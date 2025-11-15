@@ -147,3 +147,21 @@ function getUniqueDepartments(employees){
         return employees2;
 }
 getUniqueDepartments(employees);
+/***********************************************************/
+// Vérifiez si un employé n'a aucun projet assigné.
+
+// Nom de la fonction :hasEmployeesWithoutProjects
+// Saisir :employees
+// Sortir :true
+// Résultat attendu : Renvoie truesi aucun employé n'a de projets assignés, sinon false.
+function  hasEmployeesWithoutProjects(employees){
+     for(let i=0;i<employees.length;i++){
+              if(employees[i].projects.length===0){
+                return true;
+              }            
+          
+        }
+        return false;
+} 
+ hasEmployeesWithoutProjects(employees);
+ 
